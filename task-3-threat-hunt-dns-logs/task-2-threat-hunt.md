@@ -1,4 +1,4 @@
-# Task 3: Threat Hunt in DNS Logs
+# Task 2: Threat Hunt in DNS Logs
 
 ## Step 1: Understanding DNS
 
